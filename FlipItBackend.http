@@ -1,0 +1,6 @@
+@FlipItBackend_HostAddress = http://localhost:5128
+
+GET {{FlipItBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

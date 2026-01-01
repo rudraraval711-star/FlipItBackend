@@ -1,0 +1,4 @@
+wwwroot\images\placeholder.jpg
+wwwroot\images\a5e23097-c51c-46d0-ad94-e0fb10176506_asp.jpg
+wwwroot\images\cc07d8a9-63ee-4e5b-8e8f-b8a9ee2bed1f_asp.jpg
+wwwroot\images\004684a9-d627-4593-91f4-84115e686d7d_asp.jpg
